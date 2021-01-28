@@ -1,5 +1,5 @@
 Welcome to the suiteapp-screenshot wiki!
-# The Alterview Screenshot Messenger SuiteApp is a tool for connecting with other employees in the organization and ask for help or to simply remind them of any actions that might be needed. Very helpful for organizations with employees spread across geographical locations in different time zones. 
+The Alterview Screenshot Messenger SuiteApp is a tool for connecting with other employees in the organization and ask for help or to simply remind them of any actions that might be needed. Very helpful for organizations with employees spread across geographical locations in different time zones. 
 A great way to enhance productivity and communicate quick and easy.
 
 ## Overview
