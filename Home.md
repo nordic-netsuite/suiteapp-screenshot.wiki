@@ -15,13 +15,12 @@ The bundle has two inactive search templates that needs to be customized and Sav
 The search sends an email-alert when a message is created.
 
 * Edit the search and add all employees as recipients under the subtab Specific Recipients and change the name of the search and choose Save as 
-* On the email tab, change the Reply to address to a No Reply address in your company -> FROM: "noreply" <{email_address }>
+* On the email tab, change the Reply to address to a No Reply address in your company <br> FROM: "noreply" <{email_address }>
 * The user can unsubscribe to this search by changing the value in personal settings – Set preferences - Alerts
 
 ### ScreenShot Message - Weekly notification (customsearch_avns_ss_m_alert_weekly)
 The search sends an email-alert weekly to reminder the user if there are any unread messages in the users inbox.
 
 * Edit the search and change the name of the search and choose Save as 
-* On the email tab, change the Reply to address to a No Reply address in your company
-* FROM: "noreply" <{email_address }>
+* On the email tab, change the Reply to address to a No Reply address in your company <br> FROM: "noreply" <{email_address }>
 
